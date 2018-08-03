@@ -2,4 +2,4 @@
    * [Languages](Languages) -- knowledge of variable computer languages
    * Algorithms -- tips of algorithms, including code pieces
    * [Wiki](Wiki) -- wiki itself
-   * MISCs -- other stuff
+   * [MISCs](MISCs) -- other stuff
